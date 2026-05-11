@@ -5,7 +5,7 @@ class URLConstants:
     user_change = '/api/auth/user'
     orders_create = '/api/orders'
     order_user = '/api/orders'
-    ingridients = '/api/ingridients'
+    ingridients = '/api/ingredients'
 
 
     def make_url(self, path):
